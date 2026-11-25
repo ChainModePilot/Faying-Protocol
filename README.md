@@ -9,6 +9,8 @@
 
 让 AI Agent 可追溯到具体的责任实体——人类原型或组织角色——而不是停在"模型在做什么"。
 
+> **版本与分发对齐说明（Version Alignment）**：规范冻结基线 = **`Faying 1.0` & `1.1-cofay`** · `Rogue Fay` 守卫中间件与 `faying-guardian` 参考实现发布版本 = **[`v1.2.0`](https://github.com/ChainMode/Faying-Protocol/releases/tag/v1.2.0)**（`package.json` `1.2.0`，当前通过 GitHub Release / 源码分发）。
+
 [blueprint - 中文简体](./docs/zh-CN/blueprint/) ·
 [繁體 / 台灣](./docs/zh-TW/blueprint/) ·
 [English](./docs/en/blueprint/) ·
